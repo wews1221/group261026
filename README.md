@@ -11,3 +11,7 @@ uv run -m pytest . -v -s
 uv add pwdlib[argon2]
 
 uv add pyjwt
+
+uv add python-dotenv
+
+uv add redis
