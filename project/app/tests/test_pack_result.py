@@ -1,5 +1,5 @@
 from decorators.pack_result import add_numbers, greet, is_even
-from main import result
+
 
 
 def test_add_number():
