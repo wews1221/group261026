@@ -1,1 +1,1 @@
-from redis_utils import redis_homework10
+from redis_utils import consumer
